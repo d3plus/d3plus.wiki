@@ -293,7 +293,7 @@ Sets an error message to override the visualization. This halts the visualizatio
 
 ### <a name="focus" href="#focus">.focus( `false` | *String* | *Number* | *Array* | *Object* )</a>
 
-If the visualization supports it, this defines which data node to focus on. For example, this sets the center node in [Rings](Rings). The value(s) passed much match a [.id( )](#id) in your data.
+If the visualization supports it, this defines which data node to focus on. For example, this sets the center node in [Rings](Rings). The value(s) passed must match a [.id( )](#id) in your data.
 
 This method also supports passing a keyed object. Here are the supported keys:
 
