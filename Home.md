@@ -6,14 +6,14 @@ The crux of **d3plus** is its easy-to-use visualizations. By passing your data a
 | Tree Map | Scatter Plot | Stacked Area | Line Plot | Bar Plot | Pie Chart
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | <a href="http://d3plus.org/examples/basic/9029130/"><img src="https://gist.githubusercontent.com/davelandry/9029130/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/9029781/"><img src="https://gist.githubusercontent.com/davelandry/9029781/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/9029462/"><img src="https://gist.githubusercontent.com/davelandry/9029462/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/9037371/"><img src="https://gist.githubusercontent.com/davelandry/9037371/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/32517cfde67270c99092/"><img src="https://gist.githubusercontent.com/davelandry/32517cfde67270c99092/raw/thumbnail.png" width="120px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/33fc382f1f1913682ec1/"><img src="https://gist.githubusercontent.com/davelandry/33fc382f1f1913682ec1/raw/thumbnail.png" width="120px"><br>Example</a> |
-| [Documentation](Tree Map) | [Documentation](Scatter Plot) | [Documentation](Stacked Area) | [Documentation](Line Plot) | [Documentation](Bar Plot) | [Documentation](Pie Chart)
+| [Documentation](Tree-Map) | [Documentation](Scatter-Plot) | [Documentation](Stacked-Area) | [Documentation](Line-Plot) | [Documentation](Bar-Plot) | [Documentation](Pie Chart)
 
 | Network | Rings | Geo Map | Boxplot | Bubbles
 | :-: | :-: | :-: | :-: | :-: |
 | <a href="http://d3plus.org/examples/basic/9042919/"><img src="https://gist.githubusercontent.com/davelandry/9042919/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/9034389/"><img src="https://gist.githubusercontent.com/davelandry/9034389/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/9042807/"><img src="https://gist.githubusercontent.com/davelandry/9042807/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/78018ce8c3787d4e30d9/"><img src="http://i.imgur.com/qj5ZzkG.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/78018ce8c3787d4e30d9/"><img src="https://gist.githubusercontent.com/davelandry/b197f489fb0fc2093fee/raw/thumbnail.png" width="100px"><br>Example</a>
-| [Documentation](Network) | [Documentation](Rings) | [Documentation](Geo Map) | [Documentation](Box Plot) | [Documentation](Bubbles)
+| [Documentation](Network) | [Documentation](Rings) | [Documentation](Geo-Map) | [Documentation](Box-Plot) | [Documentation](Bubbles)
 
-## [SVG Text Wrapping](Text Wrapping)
+## [SVG Text Wrapping](Text-Wrapping)
 
 SVG does not natively support wrapping text. Because of this, we created our own solution to break lines of SVG text at appropriate points, while also allowing the text to resize to fit the available space (if desired). Here is an example page showing how to wrap and resize SVG text in both rectangles and circles:
 
@@ -22,10 +22,10 @@ SVG does not natively support wrapping text. Because of this, we created our own
 | <a href="http://d3plus.org/examples/utilities/a39f0c3fc52804ee859a/"><img src="https://gist.githubusercontent.com/davelandry/a39f0c3fc52804ee859a/raw/thumbnail.png" width="100px"></a> |
 
 #### Available Methods
-* [.resize( )](Text Wrapping#resize)
-* [.shape( )](Text Wrapping#shape)
-* [.text( )](Text Wrapping#text)
-* [*...and 6 more*](Text Wrapping)
+* [.resize( )](Text-Wrapping#resize)
+* [.shape( )](Text-Wrapping#shape)
+* [.text( )](Text-Wrapping#text)
+* [*...and 6 more*](Text-Wrapping)
 
 ## [Forms](Forms)
 
@@ -46,16 +46,16 @@ SVG does not natively support wrapping text. Because of this, we created our own
 
 As **d3plus** is developed, any simple functions that could be used publicly are made available for everyone to use. They are grouped into categories based on the type of data that they manipulate, and here are the categories:
 
-* [Arrays](Array Utilities)
-* [Client Browser](Client Utilities)
-* [Colors](Color Utilities)
-* [Fonts](Font Utilities)
-* [Geometry](Geometry Utilities)
-* [Miscellaneous](Basic Utilities)
-* [Networks](Network Utilities)
-* [Numbers](Number Utilities)
-* [Objects](Object Utilities)
-* [Strings](String Utilities)
+* [Arrays](Array-Utilities)
+* [Client Browser](Client-Utilities)
+* [Colors](Color-Utilities)
+* [Fonts](Font-Utilities)
+* [Geometry](Geometry-Utilities)
+* [Miscellaneous](Basic-Utilities)
+* [Networks](Network-Utilities)
+* [Numbers](Number-Utilities)
+* [Objects](Object-Utilities)
+* [Strings](String-Utilities)
 
 Here are some `d3plus.color` examples:
 

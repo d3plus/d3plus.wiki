@@ -9,7 +9,7 @@ var data = [
 ]
 ```
 
-A simple [Tree Map](Tree Map) can be generated with the following code:
+A simple [Tree Map](Tree-Map) can be generated with the following code:
 
 ```js
 d3plus.viz()
@@ -630,7 +630,7 @@ This method also supports passing a keyed object. Here are the supported keys:
 
 ### <a name="text" href="#text">.text( `false` | *String* | *Array* | *Function* | *Object* )</a>
 
-Defines the value used when labeling [shapes](#shape) and [tooltips](#tooltip). When not defined, **d3plus** defaults to using the [.id( )](#id) for all labeling. Passing an *Array* defines a list of value to try to use for labels. If the value of the first key does not fit in the allotted space (like a small square in a [tree map](Tree Map), **d3plus** will then try to fit the next value, and so on. The first value in the *Array* will always be used in [tooltips](#tooltip).
+Defines the value used when labeling [shapes](#shape) and [tooltips](#tooltip). When not defined, **d3plus** defaults to using the [.id( )](#id) for all labeling. Passing an *Array* defines a list of value to try to use for labels. If the value of the first key does not fit in the allotted space (like a small square in a [tree map](Tree-Map), **d3plus** will then try to fit the next value, and so on. The first value in the *Array* will always be used in [tooltips](#tooltip).
 
 You can also pass a function as a way of determining the text for each node. **d3plus** will pass your function the data point in question, and the function should return the value requested.
 

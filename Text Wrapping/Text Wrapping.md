@@ -53,7 +53,7 @@ Toggles verbose development mode, which displays logs and timers in the browser'
 
 ### <a name="draw" href="#draw">.draw( )</a>
 
-Wraps the text in the given [text container](Text Wrapping - Container Element).
+Wraps the text in the given [text container](#container).
 
 ---
 
@@ -97,7 +97,7 @@ This defines the type of shape to fit the text in. Accepts `"circle"` and `"squa
 
 ### <a name="size" href="#size">.size( *Array* )</a>
 
-An *Array* of 2 *numbers* to be used as a minimum and maximum font size when [resizing](Text Wrapping Resizing) text.
+An *Array* of 2 *numbers* to be used as a minimum and maximum font size when [resizing](#resize) text.
 
 ---
 

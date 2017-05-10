@@ -1,15 +1,15 @@
 As **d3plus** is developed, any simple functions that could be used publicly are made available for everyone to use. They are grouped into categories based on the type of data that they manipulate, and here are the categories:
 
-* [Arrays](Array Utilities)
-* [Client Browser](Client Utilities)
-* [Colors](Color Utilities)
-* [Fonts](Font Utilities)
-* [Geometry](Geometry Utilities)
-* [Miscellaneous](Basic Utilities)
-* [Networks](Network Utilities)
-* [Numbers](Number Utilities)
-* [Objects](Object Utilities)
-* [Strings](String Utilities)
+* [Arrays](Array-Utilities)
+* [Client Browser](Client-Utilities)
+* [Colors](Color-Utilities)
+* [Fonts](Font-Utilities)
+* [Geometry](Geometry-Utilities)
+* [Miscellaneous](Basic-Utilities)
+* [Networks](Network-Utilities)
+* [Numbers](Number-Utilities)
+* [Objects](Object-Utilities)
+* [Strings](String-Utilities)
 
 Here are some `d3plus.color` examples:
 
