@@ -6,7 +6,7 @@ The crux of **d3plus** is its easy-to-use visualizations. By passing your data a
 | Tree Map | Scatter Plot | Stacked Area | Line Plot | Bar Plot | Pie Chart
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | <a href="http://d3plus.org/examples/basic/9029130/"><img src="https://gist.githubusercontent.com/davelandry/9029130/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/9029781/"><img src="https://gist.githubusercontent.com/davelandry/9029781/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/9029462/"><img src="https://gist.githubusercontent.com/davelandry/9029462/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/9037371/"><img src="https://gist.githubusercontent.com/davelandry/9037371/raw/thumbnail.png" width="100px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/32517cfde67270c99092/"><img src="https://gist.githubusercontent.com/davelandry/32517cfde67270c99092/raw/thumbnail.png" width="120px"><br>Example</a> | <a href="http://d3plus.org/examples/basic/33fc382f1f1913682ec1/"><img src="https://gist.githubusercontent.com/davelandry/33fc382f1f1913682ec1/raw/thumbnail.png" width="120px"><br>Example</a> |
-| [Documentation](Tree-Map) | [Documentation](Scatter-Plot) | [Documentation](Stacked-Area) | [Documentation](Line-Plot) | [Documentation](Bar-Plot) | [Documentation](Pie Chart)
+| [Documentation](Tree-Map) | [Documentation](Scatter-Plot) | [Documentation](Stacked-Area) | [Documentation](Line-Plot) | [Documentation](Bar-Plot) | [Documentation](Pie-Chart)
 
 | Network | Rings | Geo Map | Boxplot | Bubbles
 | :-: | :-: | :-: | :-: | :-: |
